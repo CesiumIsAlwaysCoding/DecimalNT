@@ -14,7 +14,7 @@ export class DecimalNotation extends Notation {
       return `${(0).toFixed(placesUnder1000)}d`;
     }
 
-    const sign = value.sign < 0 ? "-" : "";
+    const sign = value.sign() < 0 ? "-" : "";
     const absVal = value.abs();
     const log10Abs = absVal.log10();
 
